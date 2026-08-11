@@ -122,7 +122,7 @@
   }
   .petal-ring{
     position:absolute; inset:0;
-    border-radius:50%;
+    border-radius:25%;
     background:linear-gradient(160deg, var(--black) 0%, var(--charcoal) 60%, #2b2526 100%);
     display:flex; align-items:center; justify-content:center;
     box-shadow: 0 40px 80px -20px rgba(16,14,15,0.4);
