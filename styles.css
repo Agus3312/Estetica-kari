@@ -290,4 +290,9 @@
     .contact-grid{grid-template-columns:1fr; gap:50px;}
     .wrap{padding:0 20px;}
     .section{padding:80px 0;}
+    /* Mobile: hide brand logo and center Google review badge */
+    .brand .logo{display:none !important}
+    .float-badge{position:relative; bottom:auto; left:auto; right:auto; margin:18px auto 0; display:flex; align-items:center; justify-content:center; background:var(--cream); border:1px solid var(--line); padding:12px 18px; box-shadow:none}
+    .float-badge .num{font-size:20px}
+    .float-badge .lbl{font-size:13px}
   }
